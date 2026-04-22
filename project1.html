@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bismi Construction | Civil Engineering</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="project1.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress">
+        <div class="scroll-progress-bar" id="scrollBar"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="logo1.png" alt="Bismi Construction" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <div class="logo-text-fallback" style="display:none;">BISMI<span>.</span></div>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="project1.html#home" class="nav-link active">Home</a></li>
+                <li><a href="project1.html#about" class="nav-link">About Us</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="project1.html#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="project1.html#contact" class="nav-link">Contact Us</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <button id="themeToggle" class="theme-btn" aria-label="Toggle Theme">
+                    <i class="ph ph-moon" id="themeIcon"></i>
+                </button>
+                <a href="#quote" class="btn-quote ripple">Download Quote</a>
+                
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content animate-up">
+                <p class="hero-subtitle">Premium Construction Services</p>
+                <h1 class="hero-title">Building The Future,<br><span>Restoring</span> The Past.</h1>
+                <p class="hero-desc">
+                    Bismi Constructions is a trusted civil construction company in Tamil Nadu, known for delivering quality projects with precision and reliability across residential and commercial sectors.
+                </p>
+                <a href="#contact" class="btn-primary ripple">Start Your Project <i class="ph ph-arrow-right"></i></a>
+            </div>
+
+            <!-- Floating Glass Card -->
+            <div class="hero-glass-card animate-up delay-2">
+                <div class="glass-info">
+                    <div class="info-item">
+                        <i class="ph ph-phone"></i>
+                        <div>
+                            <p>Call Us</p>
+                            <h4><a href="tel:+919843377421">+91 98433 77421</a></h4>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="ph ph-envelope-simple"></i>
+                        <div>
+                            <p>Email Us</p>
+                            <h4><a href="mailto:info@bismi.in">info@bismi.in</a></h4>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="ph ph-map-pin"></i>
+                        <div>
+                            <p>Location</p>
+                            <h4>Kumbakonam,Tamil Nadu, India</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image animate-up">
+                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1000&auto=format&fit=crop" alt="Construction Site" class="main-img">
+                    <div class="about-glass-badge">
+                        <h2>12+</h2>
+                        <p>Years of Trust</p>
+                    </div>
+                </div>
+
+                <div class="about-content animate-up delay-1">
+                    <p class="section-subtitle">Who We Are</p>
+                    <h2 class="section-title">A Decade of Expertise in Construction.</h2>
+                    <p class="about-text">
+                        We have the most skilled team and credible vendors in the market. Our brand has designed a systematic protocol that is in lieu of the global standards. We always strategize well in terms of planning, budgeting, and complete the project within the stipulated time and budget.
+                    </p>
+                    
+                    <div class="stats-grid">
+                        <div class="glass-card stat-card">
+                            <i class="ph ph-buildings"></i>
+                            <h3 class="stat-num" data-target="10">0</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="glass-card stat-card">
+                            <i class="ph ph-check-circle"></i>
+                            <h3 class="stat-num" data-target="500">0</h3>
+                            <p>Projects Done</p>
+                        </div>
+                        <div class="glass-card stat-card">
+                            <i class="ph ph-star"></i>
+                            <h3 class="stat-num" data-target="4.7" data-decimal="true">0</h3>
+                            <p>Client Rating</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+        <div class="container">
+            <div class="section-header text-center animate-up">
+                <p class="section-subtitle">What We Do</p>
+                <h2 class="section-title">Our Premium Services</h2>
+            </div>
+
+            <div class="services-grid">
+                <div class="glass-card service-card animate-up">
+                    <div class="service-icon"><i class="ph ph-house"></i></div>
+                    <h3>Residential Construction</h3>
+                    <p>Custom home building with premium materials and modern architectural designs tailored to your lifestyle.</p>
+                </div>
+                <div class="glass-card service-card animate-up delay-1">
+                    <div class="service-icon"><i class="ph ph-office-chair"></i></div>
+                    <h3>Commercial Projects</h3>
+                    <p>State-of-the-art office spaces, retail outlets, and commercial buildings built for functionality and aesthetics.</p>
+                </div>
+                <div class="glass-card service-card animate-up delay-2">
+                    <div class="service-icon"><i class="ph ph-paint-brush"></i></div>
+                    <h3>Interior Design</h3>
+                    <p>Luxurious interior spaces blending comfort with contemporary styling and smart space utilization.</p>
+                </div>
+                <div class="glass-card service-card animate-up delay-3">
+                    <div class="service-icon"><i class="ph ph-hammer"></i></div>
+                    <h3>Renovation</h3>
+                    <p>Transforming old structures into modern masterpieces with structural integrity and aesthetic upgrades.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section testimonials">
+        <div class="container">
+            <div class="section-header testi-header-main animate-up">
+                <div>
+                    <p class="section-subtitle">Client Talk</p>
+                    <h2 class="section-title" style="margin-bottom: 0;">What They Say</h2>
+                </div>
+                <a href="reviews.html" class="btn-link ripple">See all reviews <i class="ph ph-arrow-right"></i></a>
+            </div>
+
+            <div class="testimonials-slider-wrapper animate-up delay-1">
+                <div class="testimonials-track" id="testimonialTrack">
+                    <!-- Testimonial 1 -->
+                    <div class="glass-card testimonial-card">
+                        <div class="testi-header">
+                            <div class="avatar gray">G</div>
+                            <div class="testi-info">
+                                <h4>Gokul Baalajee</h4>
+                                <p>1 year ago</p>
+                            </div>
+                            <i class="ph-fill ph-google-logo google-icon"></i>
+                        </div>
+                        <div class="stars">★★★★★</div>
+                        <p class="testi-text">"I am beyond grateful to Bismi Construction for turning my dream home into reality. From the initial planning to the final touches, their team demonstrated exceptional professionalism."</p>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="glass-card testimonial-card">
+                        <div class="testi-header">
+                            <div class="avatar pink">B</div>
+                            <div class="testi-info">
+                                <h4>Bhuvaneswari J</h4>
+                                <p>1 year ago</p>
+                            </div>
+                            <i class="ph-fill ph-google-logo google-icon"></i>
+                        </div>
+                        <div class="stars">★★★★★</div>
+                        <p class="testi-text">"We are absolutely delighted with the incredible work done by Bismi Construction. Initially, we chose to approach them based on their excellent track record."</p>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="glass-card testimonial-card">
+                        <div class="testi-header">
+                            <div class="avatar green">S</div>
+                            <div class="testi-info">
+                                <h4>Shabnam Basha</h4>
+                                <p>1 year ago</p>
+                            </div>
+                            <i class="ph-fill ph-google-logo google-icon"></i>
+                        </div>
+                        <div class="stars">★★★★★</div>
+                        <p class="testi-text">"Thank you Bismi construction for our beautiful home... They are a very organised, trusted, professional team and a one stop solution."</p>
+                    </div>
+
+                    <!-- Testimonial 4 -->
+                    <div class="glass-card testimonial-card">
+                        <div class="testi-header">
+                            <div class="avatar" style="background: #eab308;">K</div>
+                            <div class="testi-info">
+                                <h4>Karthik R</h4>
+                                <p>8 months ago</p>
+                            </div>
+                            <i class="ph-fill ph-google-logo google-icon"></i>
+                        </div>
+                        <div class="stars">★★★★★</div>
+                        <p class="testi-text">"Their attention to detail and commitment to quality is unmatched. The project was completed on time and well within the agreed budget. Highly recommended!"</p>
+                    </div>
+
+                    <!-- Testimonial 5 -->
+                    <div class="glass-card testimonial-card">
+                        <div class="testi-header">
+                            <div class="avatar" style="background: #3b82f6;">M</div>
+                            <div class="testi-info">
+                                <h4>Meenakshi Iyer</h4>
+                                <p>6 months ago</p>
+                            </div>
+                            <i class="ph-fill ph-google-logo google-icon"></i>
+                        </div>
+                        <div class="stars">★★★★★</div>
+                        <p class="testi-text">"A truly seamless experience. Bismi Construction managed everything from approvals to final handover with utmost transparency and professionalism."</p>
+                    </div>
+
+                    <!-- Testimonial 6 -->
+                    <div class="glass-card testimonial-card">
+                        <div class="testi-header">
+                            <div class="avatar" style="background: #8b5cf6;">A</div>
+                            <div class="testi-info">
+                                <h4>Arun Kumar</h4>
+                                <p>3 months ago</p>
+                            </div>
+                            <i class="ph-fill ph-google-logo google-icon"></i>
+                        </div>
+                        <div class="stars">★★★★★</div>
+                        <p class="testi-text">"The best civil contractors in Tamil Nadu. Their innovative approach and dedication to client satisfaction make them stand out from the rest."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info animate-up">
+                    <p class="section-subtitle">Get In Touch</p>
+                    <h2 class="section-title">Let's Build Your Vision.</h2>
+                    <p class="contact-desc">Ready to turn the construction of your vision into reality? Reach out to us now! Our team is eager to discuss your project.</p>
+                </div>
+
+                <div class="contact-form-wrapper glass-card animate-up delay-1" id="quote">
+                    <h3 class="form-title">Download Our Quote Now</h3>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label>Name</label>
+                                <input type="text" name="name" required placeholder="John Doe">
+                            </div>
+                            <div class="input-group">
+                                <label>Phone</label>
+                                <input type="tel" name="phone" required placeholder="+91 00000 00000">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label>Email</label>
+                                <input type="email" name="email" required placeholder="john@example.com">
+                            </div>
+                            <div class="input-group">
+                                <label>Location</label>
+                                <input type="text" name="location" required placeholder="Chennai">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label>Plot Area</label>
+                                <select name="plotArea">
+                                    <option value="">Select Area</option>
+                                    <option value="g+1">G+1</option>
+                                    <option value="g+2">G+2</option>
+                                    <option value="g+3">G+3</option>
+                                    <option value="g+4">G+4</option>
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <label>Budget</label>
+                                <select name="budget">
+                                    <option value="">Select Budget</option>
+                                    <option value="1200-2400">1200 to 2400 sq.ft</option>
+                                    <option value="2400-3600">2400 to 3600 sq.ft</option>
+                                    <option value="3600-4800">3600 to 4800 sq.ft</option>
+                                    <option value="4800+">4800+ sq.ft</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-primary ripple w-100">Send Request</button>
+                    </form>
+                    
+                    <div id="formSuccess" class="form-success">
+                        <i class="ph ph-check-circle"></i> Message Sent Successfully!
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section faq">
+        <div class="container">
+            <div class="section-header text-center animate-up">
+                <p class="section-subtitle">FAQ's</p>
+                <h2 class="section-title">Have Questions?</h2>
+            </div>
+
+            <div class="faq-container animate-up delay-1">
+                <div class="faq-item glass-card">
+                    <div class="faq-question">
+                        <span>How many years of experience does Bismi Construction have?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>At Bismi Construction, we bring over 12 years of hands-on experience in the construction industry. Since our establishment, we have successfully completed a wide range of projects, from residential buildings to large-scale commercial constructions.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card">
+                    <div class="faq-question">
+                        <span>Do you provide services all around Tamil Nadu?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Currently, Bismi Construction primarily offers its services in and around Kumbakonam and Chennai. Our team focuses on delivering top-quality projects within this region to ensure we maintain our high standards.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card">
+                    <div class="faq-question">
+                        <span>Does Designing Service come along with the package?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, our designing service is available as an add-on option along with the construction package. This integrated approach ensures better quality control, faster timelines, consistent communication, and seamless flow of information.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card">
+                    <div class="faq-question">
+                        <span>What is the construction cost per square foot?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Cost depends on materials and design. We offer flexible budget and premium packages.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card">
+                    <div class="faq-question">
+                        <span>Can I customize the design of my home?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we provide complete customization including layout, elevation, and interiors.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card">
+                    <div class="faq-question">
+                        <span>Do you provide turnkey construction services?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we manage everything from planning to final handover.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card">
+                    <div class="faq-question">
+                        <span>What materials do you use?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We use high-quality branded materials ensuring durability and safety.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card">
+                    <div class="faq-question">
+                        <span>How do you update clients about project progress?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We share regular updates via WhatsApp, photos, and site visits.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card">
+                    <div class="faq-question">
+                        <span>Is there a dedicated project manager?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, every project has a dedicated manager for smooth execution.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card">
+                    <div class="faq-question">
+                        <span>Do you provide interior design services?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we offer interior design as part of our complete solution.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card">
+                    <div class="faq-question">
+                        <span>Do you provide post-construction support?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we provide support and guidance even after project completion.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section id="map" class="section map-section">
+    <div class="container">
+        <div class="map-wrapper glass-card animate-up">
+
+            <h3>Find Us Here</h3>
+            <p>No 12 New Periyar Nagar, Kumbakonam, Tamil Nadu</p>
+
+            <div class="map-box">
+                <iframe 
+                    src="https://www.google.com/maps?q=Kumbakonam,Tamil Nadu&output=embed"
+                    width="100%" 
+                    height="350" 
+                    style="border:0; border-radius:12px;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        BISMI<span>.</span>
+                    </div>
+                    <p>For 12 years, commitment to our trust and values. Our track record speaks for itself, making us one of the most forward-thinking organizations.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Our Latest Services</h3>
+                    <ul>
+                        <li><a href="#">Construction | Contractor in Adambur</a></li>
+                        <li><a href="#">Best Civil Construction Companies in Thanjavur District</a></li>
+                        <li><a href="#">Civil Contractors in Kumabakonam</a></li>
+                        <li><a href="#">Best home Construction Companies in kumabakonam</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="ph ph-phone"></i> <a href="tel:+919843377421">+91 98433 77421</a></li>
+                        <li><i class="ph ph-envelope-simple"></i> <a href="mailto:info@bismi.in">info@bismi.in</a></li>
+                        <li><i class="ph ph-map-pin"></i> Kumbakonam , TamilNadu</li>
+                    </ul>
+                </div>
+
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="ph-fill ph-facebook-logo"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="ph-fill ph-instagram-logo"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="ph-fill ph-linkedin-logo"></i></a>
+                </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bismi Construction. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-actions">
+        <a href="tel:+919843377421" class="float-btn call-btn" aria-label="Call Us">
+            <i class="ph-fill ph-phone-call"></i>
+        </a>
+        <a href="https://wa.me/919843377421" target="_blank" class="float-btn wa-btn" aria-label="WhatsApp Us">
+            <i class="ph-fill ph-whatsapp-logo"></i>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script2.js"></script>
+</body>
+</html>
